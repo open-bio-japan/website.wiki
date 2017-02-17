@@ -169,7 +169,7 @@ BOSC2007発表資料：
 
 ### [プロジェクトウェブページ](http://open-bio.jp/)
 
-このページ
+SourceForge
 * http://open-bio.jp/
 
 GitHub
@@ -197,7 +197,7 @@ open-bio-info メーリングリスト
 ## ヒストリ
 
 * 2017/2/17
-  * GitHub に Wiki を移行
+  * GitHub に Wiki を移行 (FrontPage は 2016/9/7 バージョンから移行)
 * 2007/9/15
   * 第７回オープンバイオ研究会の案内と BOSC2007 の項目を掲載
 * 2007/3/2-3

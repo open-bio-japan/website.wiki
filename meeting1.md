@@ -7,13 +7,13 @@ As of　Jan 24  2011
 ## 研究会の案内
 
 * 参加募集
-   * アナウンス
+   * [アナウンス](meeting1-announce)
 
 ## 研究会の記録
 
 * 発表内容
-   * 議事録
-   * スライド一覧
+   * [議事録](meetiing1-log)
+   * [スライド一覧](meeting1-slides>)
 * 写真
    * [ギャラリー](http://open-bio.jp/archive/20050311_OB1/gallery/)
 

@@ -39,10 +39,10 @@
       * ネットワークの可視化 - 山本さん
 * 写真
    * ギャラリー
-      * [オープンバイオ実習](/archive/20060310_OB3/gallery/DSC00589.JPG)
-      * [オープンスペース](/archive/20060310_OB3/gallery/DSC00587.JPG)
-      * [オープンスペース遠景](/archive/20060310_OB3/gallery/DSC00588.JPG)
-      * [ボード：ライフハック](/archive/20060310_OB3/gallery/DSC00590.JPG)
-      * [ボード：文字列対決](/archive/20060310_OB3/gallery/IMG_5406.JPG)
-      * [ボード：Hash対決](/archive/20060310_OB3/gallery/IMG_5404.JPG)
+      * [オープンバイオ実習](http://open-bio.jp/archive/20060310_OB3/gallery/DSC00589.JPG)
+      * [オープンスペース](http://open-bio.jp/archive/20060310_OB3/gallery/DSC00587.JPG)
+      * [オープンスペース遠景](http://open-bio.jp/archive/20060310_OB3/gallery/DSC00588.JPG)
+      * [ボード：ライフハック](http://open-bio.jp/archive/20060310_OB3/gallery/DSC00590.JPG)
+      * [ボード：文字列対決](http://open-bio.jp/archive/20060310_OB3/gallery/IMG_5406.JPG)
+      * [ボード：Hash対決](http://open-bio.jp/archive/20060310_OB3/gallery/IMG_5404.JPG)
 

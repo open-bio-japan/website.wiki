@@ -16,7 +16,7 @@
 
 ### アブストラクト
 
-* [PDFバージョン](/archive/20071017_OB7/openbio7.pdf) ([オリジナルサイト](http://www.g-language.org/data/gaou/open-bio/open-bio7/openbio7.pdf)) （15MB）
+* [PDFバージョン](http://open-bio.jp/archive/20071017_OB7/openbio7.pdf) ([オリジナルサイト](http://www.g-language.org/data/gaou/open-bio/open-bio7/openbio7.pdf)) （15MB）
 * HTMLバージョン （アブストラクト集）掲載しました - 2007/10/1
 
 ### 発表資料

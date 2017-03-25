@@ -8,7 +8,7 @@ As of Jan 24  2011
 
 * 参加募集
    * アナウンス
-   * [フライヤー](/archive/20051219_OB2/OB2-OpenBio-Flyer.pdf)
+   * [フライヤー](http://open-bio.jp/archive/20051219_OB2/OB2-OpenBio-Flyer.pdf)
 
 ## 研究会の記録
 

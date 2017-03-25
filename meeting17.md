@@ -60,7 +60,7 @@
 <dt>「セマンティック・ウェブはプラチナデータの夢を見るか？」</dt></dl>
 
 * 片山俊明（DBCLS）
-* [スライド](/archive/20130330_OB17/OB17-Katayama.pdf) (PDF)
+* [スライド](http://open-bio.jp/archive/20130330_OB17/OB17-Katayama.pdf) (PDF)
 
 ポスターセッションコメント： Prokaryote → Eukaryote → Human への拡張を進める。TogoStanza ではキュレーションしてチャンピオンデータにアクセスしやすくする（GapMinderを意識）。生データから統計処理など２次的な加工をしたものは Nanopub で？ 技術的には NoSQL のデータを SPARQL 検索できるようにすると普及するはず。
 
@@ -105,11 +105,11 @@
 <dt>「モヤモヤバイオ」</dt></dl>
 
 * 岩崎渉 (東京大学 大気海洋研究所)
-* [スライド](/archive/20130330_OB17/OB17-Iwasaki.pdf) (PDF)
+* [スライド](http://open-bio.jp/archive/20130330_OB17/OB17-Iwasaki.pdf) (PDF)
 
 <dl>
 <dt>「古典的医薬文献からのテキストマイニング」</dt></dl>
 
 * 梅崎雅人 (富山大学 和漢医薬学総合研究所)
-* [スライド](/archive/20130330_OB17/OB17-Umezaki.pdf) (PDF)
+* [スライド](http://open-bio.jp/archive/20130330_OB17/OB17-Umezaki.pdf) (PDF)
 

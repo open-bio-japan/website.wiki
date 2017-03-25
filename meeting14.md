@@ -17,14 +17,14 @@
 ### トーク
 
 <dl>
-<dt>「BioRubyの10年間と本当にオープンな開発をめぐる冒険」（[PDF](/archive/20110326_OB14/OB14-BioRuby-Katayama.pdf)）</dt></dl>
+<dt>「BioRubyの10年間と本当にオープンな開発をめぐる冒険」（[PDF](http://open-bio.jp/archive/20110326_OB14/OB14-BioRuby-Katayama.pdf)）</dt></dl>
 
 * 片山俊明（東大医科研 ヒトゲノム解析センター）
 
 オープンバイオの「オープン」は、もともとオープンソースに由来する。字義通りには、プログラムのソースコードが開示されていることを意味するが、基本的にはフリー（自由・無償）に「入手」したり「改変」することができるという権利のオープンさが重視されてきた。このため、BioPerl などの Open Bio* プロジェクトは非営利団体 Open Bio Foundation を設立し、ウェブサイトやメーリングリストを運営するとともに、ソースコードの履歴管理を行う CVS や SVN などのレポジトリを提供してきた。BioRuby も同様のやり方をとってきたが、開発コミュニティの規模が拡大し海外からの参加者も増えるにつれ、英語でのコミュニケーションや提供されたコードの受け入れ作業などによる負担が増加し、開発が停滞することもあった。新規参入者にとって、開発サーバのアカウントが発行されるまでの敷居は高く、実質「クローズド」な開発体制を取っているオープンソースのプロジェクトは今でも多い。この状況は「オープンバイオ」のあるべき姿なのだろうか。BioRuby では、開発コードベースを GitHub へ移行することによりこの問題を解消し、誰でもソースコードを自由に分岐できることから「参加」のオープンさを確保することができた。しかし、新しく参加した開発者が本来望んでいたことは、分岐して追加・改良したコードの本家への取り込みと配布であった。実際には、動作確認をはじめ既存のコードへの影響を検証するなど、取り込み作業には多くの労力がかかる。そこで、BioRuby では新しくプラグインシステム BioGem を開発した。プラグインによって、BioRuby の自由な改変や新機能の追加を簡単かつ安全にサポートすることができ、最後の砦であった「拡張」のオープンさに辿り着いた。プロジェクト開始から10年、BioRuby は着実に新たなステージに向かいつつある。
 
 <dl>
-<dt>「G-language Project: これまでの１０年、これからの１０年」（[PDF](/archive/20110326_OB14/OB14-G-language-Arakawa.pdf)）</dt></dl>
+<dt>「G-language Project: これまでの１０年、これからの１０年」（[PDF](http://open-bio.jp/archive/20110326_OB14/OB14-G-language-Arakawa.pdf)）</dt></dl>
 
 * 荒川和晴（慶應義塾大学 先端生命科学研究所）
 
@@ -82,7 +82,7 @@
    * 3 同・政策・メディア研究科 先端生命科学プログラム
 
 <dl>
-<dt>「TogoDB embedded: sneak preview - 次世代TogoDBが遍在する仕組み」（[PDF](/archive/20110326_OB14/OB14-TogoDB-Katayama.pdf)）</dt></dl>
+<dt>「TogoDB embedded: sneak preview - 次世代TogoDBが遍在する仕組み」（[PDF](http://open-bio.jp/archive/20110326_OB14/OB14-TogoDB-Katayama.pdf)）</dt></dl>
 
 * 片山俊明1, 中尾光輝2, 西澤達也3
    * 1 東大医科研 ヒトゲノム解析センター
@@ -144,13 +144,13 @@
    * 慶応義塾大学・先端生命科学研究所
 
 <dl>
-<dt>「次世代シーケンサーデータに対応する高速マッピング手法の開発」（[PDF](/archive/20110326_OB14/OB14-Gi.pdf)）</dt></dl>
+<dt>「次世代シーケンサーデータに対応する高速マッピング手法の開発」（[PDF](http://open-bio.jp/archive/20110326_OB14/OB14-Gi.pdf)）</dt></dl>
 
 * 魯巍 (Ro Gi)
    * 京都大学大学院情報学研究科 生命情報学講座 後藤研究室
 
 <dl>
-<dt>「次世代シークエンサーデータのアセンブル：データ量の最適化の検討」（[PDF](/archive/20110326_OB14/OB14-Koyanagi.pdf)）</dt></dl>
+<dt>「次世代シークエンサーデータのアセンブル：データ量の最適化の検討」（[PDF](http://open-bio.jp/archive/20110326_OB14/OB14-Koyanagi.pdf)）</dt></dl>
 
 * 小柳亮, 藤江学, 宇佐美剛志, 生田哲朗
    * OIST
@@ -162,7 +162,7 @@
    * お茶の水女子大
 
 <dl>
-<dt>「和漢薬研究におけるケモ・バイオインフォマティクス」（[PDF](/archive/20110326_OB14/OB14-Medicine-Tada.pdf:)）</dt></dl>
+<dt>「和漢薬研究におけるケモ・バイオインフォマティクス」（[PDF](http://open-bio.jp/archive/20110326_OB14/OB14-Medicine-Tada.pdf:)）</dt></dl>
 
 * 梅崎(多田)雅人
    * 富山大学・和漢医薬学総合研究所
@@ -180,7 +180,7 @@
    * 東大医科研 ヒトゲノム解析センター
 
 <dl>
-<dt>「納豆菌ゲノムプロジェクトと metavelvet とシジミの de novo transcriptome」（[PDF](/archive/20110326_OB14/OB14-Hachiya.pdf)）</dt></dl>
+<dt>「納豆菌ゲノムプロジェクトと metavelvet とシジミの de novo transcriptome」（[PDF](http://open-bio.jp/archive/20110326_OB14/OB14-Hachiya.pdf)）</dt></dl>
 
 * 八谷剛史
    * 慶応大

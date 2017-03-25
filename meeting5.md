@@ -31,7 +31,7 @@
 ## オープンスペースで取り上げたいトピック
 
 * バイオインフォでの ActiveRecord と O/R マッピングの利用について
-   * [第４回研究会の中尾さんのスライド 120 枚](/archive/20061031_OB4/OB4-ActiveRecord-Nakao.pdf) の後半がじっくり見たいぞ（やりましょう！なかお）
+   * [第４回研究会の中尾さんのスライド 120 枚](http://open-bio.jp/archive/20061031_OB4/OB4-ActiveRecord-Nakao.pdf) の後半がじっくり見たいぞ（やりましょう！なかお）
 * バイオインフォマティクス研究における Ruby on Rails の利用事例を持ち寄って語り合う
    * たんたんと das_server on Rails の開発をする（なかお）
    * acts_as_biomoby の仕様を考える（なかお）

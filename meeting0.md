@@ -11,8 +11,8 @@ BOF の当初の目的や日程等プログラムについては[アナウンス
 * 参加募集
   * [アナウンス](meeting0-announce)
 * ポスター
-  * [オリジナルエディション](/archive/20041213_BOF/poster/OpenBioBOF2004.pdf) (1MB)
-  * [デザイナーズエディション](/archive/20041213_BOF/poster/OpenBioBOF2004DX.pdf) (4MB) remixed by Shinobu Okamoto
+  * [オリジナルエディション](http://open-bio.jp/archive/20041213_BOF/poster/OpenBioBOF2004.pdf) (1MB)
+  * [デザイナーズエディション](http://open-bio.jp/archive/20041213_BOF/poster/OpenBioBOF2004DX.pdf) (4MB) remixed by Shinobu Okamoto
 
 ## BOFの記録
 
@@ -20,6 +20,6 @@ BOF の当初の目的や日程等プログラムについては[アナウンス
   * [議事録](meeting0-log)
   * [スライド一覧](meeting0-slides)
 * 写真
-  * [ギャラリー](/archive/20041213_BOF/gallery/)
+  * [ギャラリー](http://open-bio.jp/archive/20041213_BOF/gallery/)
 
 

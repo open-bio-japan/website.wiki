@@ -1,6 +1,6 @@
 オープンバイオ対決 というテーマで考えていたもののうち、「関数/メソッド比較表」の部分の作成を行ってみました。これの元のアイデアは、高林さんのブログ「[配列操作の比較表: Ruby, Python, JavaScript, Perl, C++](http://0xcc.net/blog/archives/000043.html)」です。
 
-* [サマリ](/archive/20060310_OB3/Ruby-Python-Perl.pdf) (PDF)
+* [サマリ](http://open-bio.jp/archive/20060310_OB3/Ruby-Python-Perl.pdf) (PDF)
 
 ## 配列
 

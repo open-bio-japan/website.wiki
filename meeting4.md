@@ -30,7 +30,7 @@
 第４回オープンバイオ研究会と第３回オントロジー研究会の発表概要です。
 
 * HTMLバージョン
-* [PDFバージョン](/archive/20061031_OB4/OB4-abstracts.pdf)
+* [PDFバージョン](http://open-bio.jp/archive/20061031_OB4/OB4-abstracts.pdf)
 
 ### スケジュール
 

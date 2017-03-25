@@ -15,5 +15,5 @@ As of　Jan 24  2011
    * 議事録
    * スライド一覧
 * 写真
-   * [ギャラリー](/archive/20050311_OB1/gallery/)
+   * [ギャラリー](http://open-bio.jp/archive/20050311_OB1/gallery/)
 

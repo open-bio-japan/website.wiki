@@ -18,7 +18,7 @@ As of Jan 24  2011
 
 ### 開催の趣旨など
 
-片山さん ([スライド](/archive/20041213_BOF/OpenBioBOF-Katayama.pdf))
+片山さん ([スライド](http://open-bio.jp/archive/20041213_BOF/OpenBioBOF-Katayama.pdf))
 
 * 開催の経緯
 * 謝辞
@@ -30,20 +30,20 @@ As of Jan 24  2011
 
 発表者全員が前に出て記念撮影をしました。
 
-* [ギャラリー](/archive/20041213_BOF/gallery/)
+* [ギャラリー](http://open-bio.jp/archive/20041213_BOF/gallery/)
 
 ## プロジェクト紹介
 
 ### [KNOB](http://knob.sourceforge.jp/)
 
-二階堂さん ([スライド](/archive/20041213_BOF/KNOB-Nikaido.pdf))
+二階堂さん ([スライド](http://open-bio.jp/archive/20041213_BOF/KNOB-Nikaido.pdf))
 
 * KNOPPIX for Bio
 * SFSサーバでネットワークから起動
 
 ### 日本のバイオインフォコミュニティ
 
-坊農さん ([スライド](/archive/20041213_BOF/Community-Bono.pdf))
+坊農さん ([スライド](http://open-bio.jp/archive/20041213_BOF/Community-Bono.pdf))
 
 * 自己紹介
    * 1998頃からBioPerlを使っていた
@@ -70,7 +70,7 @@ As of Jan 24  2011
 
 ### [GBrowse](http://www.gmod.org/ggb/)
 
-川路さん ([スライド](/archive/20041213_BOF/GBrowse-Kawaji.pdf))
+川路さん ([スライド](http://open-bio.jp/archive/20041213_BOF/GBrowse-Kawaji.pdf))
 
 * GBrowseって何？
    * 3大ゲノムブラウザ
@@ -98,7 +98,7 @@ As of Jan 24  2011
 
 ### SOKOS
 
-金さん ([スライド](/archive/20041213_BOF/SOKOS-Kin.pdf))
+金さん ([スライド](http://open-bio.jp/archive/20041213_BOF/SOKOS-Kin.pdf))
 
 * RNA sequence analysis
    * Similarity Computation
@@ -134,7 +134,7 @@ As of Jan 24  2011
 
 ### [Biopython](http://biopython.org/)
 
-増田さん ([スライド](/archive/20041213_BOF/Biopython-Masuda.pdf))
+増田さん ([スライド](http://open-bio.jp/archive/20041213_BOF/Biopython-Masuda.pdf))
 
 <dl>
 <dt>挙手によるアンケート</dt></dl>
@@ -167,7 +167,7 @@ Pythonを書ける人     --- 数人
 
 ### [BioConductor](//bioconductor.org/)
 
-田崎さん ([スライド](/archive/20041213_BOF/BioConductor-Tazaki.pdf))
+田崎さん ([スライド](http://open-bio.jp/archive/20041213_BOF/BioConductor-Tazaki.pdf))
 
 * BioConductor は R上にインプリメントされている
 * R is poorman's S
@@ -217,7 +217,7 @@ BioRuby を使っている人      --- 16人
 
 ### [BioRuby](http://bioruby.org/), [RRb, Ruby-RMathLib](http://rrb.sourceforge.net/)
 
-中尾さん ([スライド](/archive/20041213_BOF/BioRuby-RRb-Nakao.pdf), [mov](/archive/20041213_BOF/BioRuby-RRb-Nakao.mov))
+中尾さん ([スライド](http://open-bio.jp/archive/20041213_BOF/BioRuby-RRb-Nakao.pdf), [mov](http://open-bio.jp/archive/20041213_BOF/BioRuby-RRb-Nakao.mov))
 
 * BioRuby
    * 開発者は9人くらい
@@ -280,7 +280,7 @@ BioRuby を使っている人      --- 16人
 
 ### [G-language](http://www.g-language.org/), [E-cell](http://www.e-cell.org/)
 
-荒川さん ([スライド](/archive/20041213_BOF/G-language-Arakawa.pdf))
+荒川さん ([スライド](http://open-bio.jp/archive/20041213_BOF/G-language-Arakawa.pdf))
 
 * E-Cell Simulation Environment
    * 1996-
@@ -325,7 +325,7 @@ G-languageを使ったことがある人 --- 4人
 
 ### [BioJava](http://biojava.org/)
 
-篠山さん ([スライド](/archive/20041213_BOF/BioJava-Sasayama.pdf))
+篠山さん ([スライド](http://open-bio.jp/archive/20041213_BOF/BioJava-Sasayama.pdf))
 
 * Javaで書かれたBioinformatics用のライブラリ集
 * Java言語の特徴
@@ -370,7 +370,7 @@ MacOS(OS X)をメインで使っている人 --- 13人
 
 ### [JAMBO](http://jambo.sourceforge.jp/), [EMBOSS](http://emboss.sourceforge.net/)
 
-多賀谷さん ([スライド](/archive/20041213_BOF/EMBOSS-JAMBO-Tagaya.pdf))
+多賀谷さん ([スライド](http://open-bio.jp/archive/20041213_BOF/EMBOSS-JAMBO-Tagaya.pdf))
 
 <dl>
 <dt>挙手によるアンケート</dt></dl>
@@ -419,7 +419,7 @@ Linuxをメインに使っている人 --- 16人
 
 ### [Ensembl](http://www.emboss.org/)
 
-癸生川(きぶかわ)さん ([スライド](/archive/20041213_BOF/Ensembl-Kibukawa.ppt), [EnsShow](/archive/20041213_BOF/Ensembl-Kibukawa/EnsShow.html), [MousePolymorphism](/archive/20041213_BOF/Ensembl-Kibukawa/MousePolymorphism.html), [AtEnsembl](/archive/20041213_BOF/Ensembl-Kibukawa/AtEnsembl.html))
+癸生川(きぶかわ)さん ([スライド](http://open-bio.jp/archive/20041213_BOF/Ensembl-Kibukawa.ppt), [EnsShow](http://open-bio.jp/archive/20041213_BOF/Ensembl-Kibukawa/EnsShow.html), [MousePolymorphism](http://open-bio.jp/archive/20041213_BOF/Ensembl-Kibukawa/MousePolymorphism.html), [AtEnsembl](http://open-bio.jp/archive/20041213_BOF/Ensembl-Kibukawa/AtEnsembl.html))
 
 <dl>
 <dt>挙手によるアンケート</dt></dl>
@@ -502,7 +502,7 @@ Windowsをメインに使っている人 --- 13人
 
 ### [Xgrid](http://www.apple.com/acg/xgrid/)
 
-荻島さん ([スライド](/archive/20041213_BOF/Xgrid-Ogishima.pdf))
+荻島さん ([スライド](http://open-bio.jp/archive/20041213_BOF/Xgrid-Ogishima.pdf))
 
 * グリッドコンピューティングとは？
    * 疎結合なヘテロな分散コンピューティング
@@ -542,7 +542,7 @@ Xgridを使ったことがある人 --- 4人
 
 ### [SO](http://song.sourceforge.net/) (Sequence Ontology)
 
-粕川さん ([スライド](/archive/20041213_BOF/SO-Kasukawa.pdf))
+粕川さん ([スライド](http://open-bio.jp/archive/20041213_BOF/SO-Kasukawa.pdf))
 
 * 仕事の多くは何かを"joining"すること
    * joinするデータの形を整える

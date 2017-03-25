@@ -1,5 +1,3 @@
-(As of Apr 13  2008)
-
 ## オープンバイオBOF@GIW2004
 
 2004年12月13日に「第０回オープンバイオ研究会（仮）」ということで [GIW2004](http://giw.ims.u-tokyo.ac.jp/giw2004/) にて BoF (Birds of a Feather) を開催しました。
@@ -21,3 +19,5 @@ BOF の当初の目的や日程等プログラムについては[アナウンス
   * [スライド一覧](meeting0-slides)
 * 写真
   * [ギャラリー](/archive/20041213_BOF/gallery/)
+
+(As of Apr 13  2008)

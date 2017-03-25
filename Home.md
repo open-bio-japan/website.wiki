@@ -202,6 +202,8 @@ open-bio-info メーリングリスト
 
 ## ヒストリ
 
+* 2017/3/25
+  * GitHub Wiki に過去のコンテンツを rd2markdown でコンバートして収録
 * 2017/2/17
   * GitHub に Wiki を移行 (FrontPage は 2016/9/7 バージョンから移行)
 * 2007/9/15

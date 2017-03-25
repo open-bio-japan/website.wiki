@@ -60,3 +60,6 @@
 
 * 診療情報の利活用によるフェノタイピング
   * 荻島創一（東北大学東北メディカル・メガバンク機構）
+
+* DockerでMEGADOCKのサンプルを動かす[スライド](http://qiita.com/metaVariable/items/fadb5110c04ebb13527c)
+  * 青山健人（東京工業大学情報理工学院）

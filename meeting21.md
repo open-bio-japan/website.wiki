@@ -21,11 +21,11 @@
 
 オープンバイオ研究会での発表についてはとくに参加申し込みは必要ありません。直接会場にお越しください。分子生物情報研究会での発表希望と会場までのアクセスについては下記のサイトを参照して下さい。
 
-* [分子生物情報研究会](http://bioinfo.ec.t.kanazawa-u.ac.jp/~ken/sigmbi/)
+* [人工知能学会 分子生物情報研究会](http://bioinfo.ec.t.kanazawa-u.ac.jp/~ken/sigmbi/)
 
 バイオ情報学研究会での発表希望と参加登録については下記のサイトを参照してください。
 
-* [バイオ情報学研究会](http://www.ipsj.or.jp/kenkyukai/event/bio45.html)
+* [情報処理学会 バイオ情報学研究会](http://www.ipsj.or.jp/kenkyukai/event/bio49.html)
 
 ### ４コマプレゼン
 

@@ -36,52 +36,50 @@
 
 * [第21回](meeting21)
 * [第20回](meeting20)
-* 第19回
-* 第18回
-* 第17回
-* 第16回
-* 第15回
-* 第14回
-* 第13回
-   * アブストラクト
-* 第12回
-   * オープンスペース
-* 第11回
-   * アブストラクト
-* 第10回
-   * オープンスペース
-* 第９回
-   * アブストラクト
-   * スライド
-* 第８回
-   * オープンスペース
-* 第７回
-   * アブストラクト
-   * スライド
-* 第６回
-   * アブストラクト
-   * スライド
-* 第５回
-   * オープンスペース
-* 第４回
-   * アブストラクト
-   * スライド
-* 第３回
-   * アナウンス
-   * オープンスペース
-* 第２回
-   * アナウンス
-   * 議事録
-   * スライド
-* 第１回
-   * アナウンス
-   * スライド
-* 第０回
-   * アナウンス
-   * 議事録
-   * スライド
+* [第19回](meeting19)
+* [第18回](meeting18)
+* [第17回](meeting17)
+* [第16回](meeting16)
+* [第15回](meeting15)
+* [第14回](meeting14)
+* [第13回](meeting13)
+   * [アブストラクト](meeting13-abstract)
+* [第12回](meeting12)
+   * [オープンスペース](meeting12-openspace-log)
+* [第11回](meeting11)
+   * [アブストラクト](meeting11-abstract)
+* [第10回](meeting10)
+   * [オープンスペース](meeting10-openspace-log)
+* [第９回](meeting9)
+   * [アブストラクト](meeting9-abstract)
+   * [スライド](meeting9-slides)
+* [第８回](meeting8)
+   * [オープンスペース](meeting8-openspace-log)
+* [第７回](meeting7)
+   * [アブストラクト](meeting7-abstract)
+   * [スライド](meeting7-slides)
+* [第６回](meeting6)
+   * [アブストラクト](meeting6-abstract)
+   * [スライド](meeting6-slides)
+* [第５回](meeting5)
+   * [オープンスペース](meeting5-openspace-log)
+* [第４回](meeting4)
+   * [アブストラクト](meeting4-abstract)
+   * [スライド](meeting4-slides)
+* [第３回](meeting3)
+   * [アナウンス](meeting3-announce)
+   * [オープンスペース](meeting3-openspace-log)
+* [第２回](meeting2)
+   * [アナウンス](meeting2-announce)
+   * [議事録](meeting2-log)
+   * [スライド](meeting2-slides)
+* [第１回](meeting1)
+   * [アナウンス](meeting1-announce)
+   * [スライド](meeting1-slides)
+* [第０回](meeting0)
+   * [アナウンス](meeting0-announce)
+   * [議事録](meeting0-log)
+   * [スライド](meeting0-slides)
 
-### 最新の20件
 
-{{recent}}
 

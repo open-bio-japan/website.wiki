@@ -1,3 +1,5 @@
+# オープンバイオ研究会
+
 オープンソースのバイオインフォマティクスプロジェクトを推進
 * 英名 Japan Open Bioinformatics Research Group
 * 通称 Open Bio Japan

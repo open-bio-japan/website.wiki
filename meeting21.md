@@ -50,7 +50,7 @@
   * 片山俊明（ライフサイエンス統合データベースセンター）
 
 
-* 目バーチャルスクリーニング
+* 目バーチャルスクリーニング http://vivs.cloudapp.net/
   * 大上雅史（東京工業大学情報理工学院）
 
 * 日本語でNCBIを検索できるjNCBI http://www.g-language.org/jncbi/

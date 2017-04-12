@@ -63,3 +63,6 @@
 
 * DockerでMEGADOCKのサンプルを動かす[スライド](http://qiita.com/metaVariable/items/fadb5110c04ebb13527c)
   * 青山健人（東京工業大学情報理工学院）
+
+* 超高速化合物フィルタリング手法"Spresso"
+  * 柳澤渓甫（東京工業大学情報理工学院）

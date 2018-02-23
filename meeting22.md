@@ -2,7 +2,7 @@
 
 2018年3月9日の午前〜、北陸先端科学技術大学院大学にて開催します。
 
-今回は3月8日の[第65回SIG-MBI](http://www.sigmbi.jp/)、3月9〜10日の第53回[SIG BIO](http://www.ipsj.or.jp/kenkyukai/event/bio53.html)と連続開催となります。
+今回は3月8日の第65回[SIG-MBI](http://www.sigmbi.jp/)、3月9〜10日の第53回[SIG BIO](http://www.ipsj.or.jp/kenkyukai/event/bio53.html)と連続開催となります。
 
 宿泊申し込みはこちらから → http://bioinfo.ec.t.kanazawa-u.ac.jp/~ken/sigmbi/reserve.html
 

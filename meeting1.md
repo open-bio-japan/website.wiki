@@ -13,7 +13,7 @@ As of　Jan 24  2011
 
 * 発表内容
    * [議事録](meetiing1-log)
-   * [スライド一覧](meeting1-slides>)
+   * [スライド一覧](meeting1-slides)
 * 写真
    * [ギャラリー](http://open-bio.jp/archive/20050311_OB1/gallery/)
 

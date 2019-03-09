@@ -14,5 +14,7 @@
   * 太田潤（岡山大学）
 * [BioRuby](http://example.org/スライドへのリンク)
   * 後藤直久（大阪大学）
+* [高速塩基配列検索GGGenome](http://example.org/スライドへのリンク)
+  * 内藤雄樹（DBCLS）
 * [発表タイトル](http://example.org/スライドへのリンク)
   * 名前（所属）

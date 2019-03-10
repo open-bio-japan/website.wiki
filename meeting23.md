@@ -14,7 +14,7 @@
   * 太田潤（岡山大学）
 * [BioRuby](http://example.org/スライドへのリンク)
   * 後藤直久（大阪大学）
-* [高速塩基配列検索GGGenome](http://example.org/スライドへのリンク)
+* [高速塩基配列検索GGGenome《ゲゲゲノム》](http://data.dbcls.jp/~meso/pdf/OpenBio2019_GGGenome_Naito.pdf)
   * 内藤雄樹（DBCLS）
 * [深層学習を用いたスコアマトリクス推定](http://example.org/スライドへのリンク)
   * 賀来智博（東京工業大学）

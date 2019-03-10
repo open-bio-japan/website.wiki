@@ -18,7 +18,7 @@
   * 内藤雄樹（DBCLS）
 * [深層学習を用いたスコアマトリクス推定](http://example.org/スライドへのリンク)
   * 賀来智博（東京工業大学）
-* [Tiny Amazon Wrapper](https://www.dropbox.com/s/izaeqyn1cakw969/20190310TAW.pptx?dl=0) & [LPMX](https://github.com/JasonYangShadow/lpmx)
+* [LPMX](https://github.com/JasonYangShadow/lpmx) & [Tiny Amazon Wrapper](https://www.dropbox.com/s/izaeqyn1cakw969/20190310TAW.pptx?dl=0)
   * 笠原雅弘（東京大学）
 * [発表タイトル](http://example.org/スライドへのリンク)
   * 名前（所属）

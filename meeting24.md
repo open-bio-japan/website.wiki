@@ -15,5 +15,5 @@
 * [発表タイトル](http://example.org/スライドへのリンク)
   * 名前（所属）
 
-* NGS4NGS - Next Generation Service For Next Generation Sequencing
- * Masaomi Hatakeyama (Functional Genomics Center Zurich, Switzerland)
+* [NGS4NGS - Next Generation Service For Next Generation Sequencing]()
+  * Masaomi Hatakeyama (Functional Genomics Center Zurich, Switzerland)

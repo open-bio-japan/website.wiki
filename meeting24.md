@@ -17,3 +17,7 @@
 
 * [NGS4NGS - Next Generation Service For Next Generation Sequencing]()
   * Masaomi Hatakeyama (Functional Genomics Center Zurich, Switzerland)
+
+* [薬物動態データベースDruMAPのRDF化と今後の展望]()
+ * HIGUCHI, Chihiro 
+(National Institutes of Biomedical Innovation, Health and Nutrition)

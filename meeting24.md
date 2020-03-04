@@ -19,3 +19,7 @@
 * [薬物動態データベースDruMAPのRDF化と今後の展望]()
   * HIGUCHI, Chihiro 
 (National Institutes of Biomedical Innovation, Health and Nutrition)
+
+* [生命科学系公共データベースによる実習を立案した経験](http://example.org/スライドへのリンク)
+  * 太田潤（岡山大学）
+

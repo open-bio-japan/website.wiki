@@ -1,8 +1,7 @@
 # 第24回オープンバイオ研究会
 
 第24回オープンバイオ研究会を、2020年3月14日(土)の午前から、北陸先端科学技術大学院大学にて開催します。
-
-今回は3月12日の第61回[SIG BIO](http://www.ipsj.or.jp/kenkyukai/event/bio61.html)、
+3月12日の第61回[SIG BIO](http://www.ipsj.or.jp/kenkyukai/event/bio61.html)、
 3月13日の第70回[SIG-MBI](http://www.sigmbi.jp/)と連続開催になります。
 
 宿泊申し込みはこちらから → http://bioinfo.ec.t.kanazawa-u.ac.jp/~ken/sigmbi/

@@ -16,7 +16,7 @@
 * [発表タイトル](http://example.org/スライドへのリンク)
   * 名前（所属）
 
-* [生命科学系公共データベースによる実習を立案した経験](http://example.org/スライドへのリンク)
+* [生命科学系公共データベースによる実習を立案した経験](http://www.cc.okayama-u.ac.jp/~jo25/open_bio_presentation/open_bio_japan_Ohta_20200314.pdf)
   * 太田潤（岡山大学）
 
 * グラフにおけるデータモデルの苦悩 〜ヒトはなぜ切り刻んでくっつけるのか〜

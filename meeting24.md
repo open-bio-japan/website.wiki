@@ -36,5 +36,5 @@
 * 医学研究におけるバイオインフォマティクス
   * 鎌田真由美（京都大学）
 
-* プロテオーム研究のデータジャーナル Journal of Proteome Data and Methods 創刊に向けて
+* [プロテオーム研究のデータジャーナル Journal of Proteome Data and Methods 創刊に向けて](https://www.jstage.jst.go.jp/static/files/ja/pub_20190315_Seminar06.pdf)
   * 河野信（日本プロテオーム学会/富山国際大学）

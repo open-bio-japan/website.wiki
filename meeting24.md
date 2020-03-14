@@ -19,7 +19,7 @@
 * [生命科学系公共データベースによる実習を立案した経験](http://www.cc.okayama-u.ac.jp/~jo25/open_bio_presentation/open_bio_japan_Ohta_20200314.pdf)
   * 太田潤（岡山大学）
 
-* グラフにおけるデータモデルの苦悩 〜ヒトはなぜ切り刻んでくっつけるのか〜
+* [グラフにおけるデータモデルの苦悩 〜ヒトはなぜ切り刻んでくっつけるのか〜](https://docs.google.com/presentation/d/1yXO_RUrSyYYjp-PTFun3F404Mmz94obsR32DANKLj4o/edit#slide=id.p)
   * 片山俊明(ライフサイエンス統合データベースセンター)
 
 * [バイオバンク・ネットワークにおける共通データ項目の策定](https://bit.ly/2U6HpnY)

@@ -20,7 +20,7 @@
 * http://open-bio.jp/book/
 
 また、日本バイオインフォマティクス学会 (JSBi) のニュースレター第12号に「バイオインフォマティクスコミュニティの新潮流」として、オープンバイオ研究会の活動を含む特集記事が掲載されていますので、ぜひご覧ください。
-* http://www.jsbi.org/pdfs/NewsLetter/newsletter_12.pdf
+* https://www.jsbi.org/media/files/_u/topic/file/NL12.pdf
 
 ## 研究会
 

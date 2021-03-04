@@ -2,7 +2,7 @@
 
 第25回オープンバイオ研究会を、2021年3月13日(土)にオンライン開催します。
 3月11日(木)の[第65回 SIG BIO](http://www.ipsj.or.jp/kenkyukai/event/bio65.html)、
-3月12日(金)の[NEDO AIとVRを活用した分子ロボット共創環境の研究開発 キックオフシンポジウム](http://molecular-robotics.co.jp/jp/kickoff/)と連続開催になります。
+3月12日(金)の[NEDO AIとVRを活用した分子ロボット共創環境の研究開発 キックオフシンポジウム](http://molecular-robotics.co.jp/jp/kickoff/)とバーチャルな連続開催となります。
 
 ## 参加方法
 

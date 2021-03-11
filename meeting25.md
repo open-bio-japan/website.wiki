@@ -67,6 +67,9 @@ Zoom での開催となります。当日になりましたら下記リンクか
 * KusakiDB v1.0: a novel approach for assessing the existence and completeness of orthogroups in plant species
   * Andrea Ghelfi（かずさDNA研究所）
 
+* [（仮題）Pajekによる新型コロナウイルス感染者のつながりの可視化](http://example.org/スライドへのリンク)
+  * 太田 潤（岡山大学）
+
 ## 総合討論
 
 現状における課題（国の政策〜研究室レベルの問題などなんでも）やオープンバイオならではの開発テーマなど、

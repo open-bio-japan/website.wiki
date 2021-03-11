@@ -64,6 +64,8 @@ Zoom での開催となります。当日になりましたら下記リンクか
 * [発表タイトル](http://example.org/スライドへのリンク)
   * 名前（所属）
 
+* KusakiDB v1.0: a novel approach for assessing the existence and completeness of orthogroups in plant species
+  * Andrea Ghelfi（かずさDNA研究所）
 
 ## 総合討論
 

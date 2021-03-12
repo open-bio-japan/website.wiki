@@ -64,7 +64,7 @@ Zoom での開催となります。当日になりましたら下記リンクか
 * [発表タイトル](http://example.org/スライドへのリンク)
   * 名前（所属）
 
-* [KusakiDB v1.0: a novel approach for assessing the existence and completeness of orthogroups in plant species](https://github.com/aghelfi/kusakiDB)
+* [KusakiDB v1.0: a novel approach for assessing the existence and completeness of orthogroups in plant species](https://github.com/aghelfi/kusakiDB/blob/brief_presentation/kusakiDB_presentation.pdf)
   * Andrea Ghelfi（かずさDNA研究所）
 
 * [（仮題）Pajekによる新型コロナウイルス感染者のつながりの可視化](http://example.org/スライドへのリンク)

@@ -44,7 +44,7 @@ Zoom での開催となります。当日になりましたら下記リンクか
   * 片山 俊明（ライフサイエンス統合データベースセンター）
   * もしくは守屋さん
 
-* TogoMedium update 2021
+* [TogoMedium update 2021](http://growthmedium.org/presentation/OpenBio_TogoMedium_20210313.pdf)
   * 川島　秀一（ライフサイエンス統合データベースセンター）
 
 * Med2RDFによる医科学データベースの情報統合

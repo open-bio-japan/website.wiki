@@ -47,16 +47,16 @@ Zoom での開催となります。当日になりましたら下記リンクか
 * [TogoMedium update 2021](http://growthmedium.org/presentation/OpenBio_TogoMedium_20210313.pdf)
   * 川島　秀一（ライフサイエンス統合データベースセンター）
 
-* Med2RDFによる医科学データベースの情報統合
+* [Med2RDFによる医科学データベースの情報統合](https://docs.google.com/presentation/d/1m-YeD3eK1Ypauo65i0O1eiFH6b9HmjCOy2T76bPnoGI/edit#slide=id.gc605f01f44_0_357)
   * 鎌田 真由美（京都大学医学研究科）
 
-* インタビューフォームの構造化
+* [インタビューフォームの構造化](https://docs.google.com/presentation/d/1m-YeD3eK1Ypauo65i0O1eiFH6b9HmjCOy2T76bPnoGI/edit#slide=id.gc605f01f44_0_375)
   * 鎌田 真由美（京都大学医学研究科）
 
 * [AIホスピタルの実現にむけて 山口大学の取り組み](http://example.org/スライドへのリンク)
   * 中津井 雅彦（山口大学）
 
-* 構造変異を含むバリアント情報のRDFによる標準化
+* [構造変異を含むバリアント情報のRDFによる標準化](https://docs.google.com/presentation/d/1m-YeD3eK1Ypauo65i0O1eiFH6b9HmjCOy2T76bPnoGI/edit#slide=id.gc605f01f44_0_366)
   * 鎌田 真由美（京都大学医学研究科）
 
 * [KusakiDB v1.0: a novel approach for assessing the existence and completeness of orthogroups in plant species](https://github.com/aghelfi/kusakiDB/blob/brief_presentation/kusakiDB_presentation.pdf)

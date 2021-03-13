@@ -26,8 +26,6 @@ Zoom での開催となります。当日になりましたら下記リンクか
 
 なお、発表タイトルにスライドへのリンクを付けていただけると幸いです。
 
-### DBCLS
-
 * イントロダクション [データベース統合のその先と課題](https://docs.google.com/presentation/d/1m-YeD3eK1Ypauo65i0O1eiFH6b9HmjCOy2T76bPnoGI/edit?usp=sharing)
   * 片山 俊明（ライフサイエンス統合データベースセンター）
 
@@ -46,24 +44,17 @@ Zoom での開催となります。当日になりましたら下記リンクか
   * 片山 俊明（ライフサイエンス統合データベースセンター）
   * もしくは守屋さん
 
-### Med2RDF/VISC
-
 * Med2RDFによる医科学データベースの情報統合
   * 鎌田 真由美（京都大学医学研究科）
 
 * インタビューフォームの構造化
   * 鎌田 真由美（京都大学医学研究科）
 
+* [（仮題）AIホスピタルの実現にむけて 山口大学の取り組み](http://example.org/スライドへのリンク)
+  * 中津井 雅彦（山口大学）
+
 * 構造変異を含むバリアント情報のRDFによる標準化
   * 鎌田 真由美（京都大学医学研究科）
-
-* VISCのGVOをライブコーディング
-  * 川島 秀一（ライフサイエンス統合データベースセンター）
-
-### 適切なセクション名
-
-* [発表タイトル](http://example.org/スライドへのリンク)
-  * 名前（所属）
 
 * [KusakiDB v1.0: a novel approach for assessing the existence and completeness of orthogroups in plant species](https://github.com/aghelfi/kusakiDB/blob/brief_presentation/kusakiDB_presentation.pdf)
   * Andrea Ghelfi（かずさDNA研究所）
@@ -74,9 +65,6 @@ Zoom での開催となります。当日になりましたら下記リンクか
 * [BioRubyのRuby3.0.0対応状況](https://drive.google.com/file/d/1PRAjdkOqDdZtWi-xLp0bkHZZvfpzmfI0/view?usp=sharing)
   * 後藤 直久（大阪大学）
 
-* [（仮題）AIホスピタルの実現にむけて 山口大学の取り組み](http://example.org/スライドへのリンク)
-  * 中津井 雅彦（山口大学）
-
 ## 総合討論
 
 現状における課題（国の政策〜研究室レベルの問題などなんでも）やオープンバイオならではの開発テーマなど、
@@ -86,6 +74,7 @@ Zoom での開催となります。当日になりましたら下記リンクか
 * データベースと手元の生データの架橋
 * いつまでやるのSPARQLthon
 * これからの人生
+* VISCのGVOをライブコーディング
 
 適当にトピックを取捨選択しながら、Google docsかslidesにメモをとりながらお話できればと思います。
 

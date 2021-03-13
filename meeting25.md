@@ -65,7 +65,7 @@ Zoom での開催となります。当日になりましたら下記リンクか
 * [KusakiDB v1.0: a novel approach for assessing the existence and completeness of orthogroups in plant species](https://github.com/aghelfi/kusakiDB/blob/brief_presentation/kusakiDB_presentation.pdf)
   * Andrea Ghelfi（かずさDNA研究所）
 
-* [Pajekを使う](http://example.org/スライドへのリンク)
+* [Pajekを使う](http://www.cc.okayama-u.ac.jp/~jo25/open_bio_presentation/open_bio_japan_Ohta_20210313.pdf)
   * 太田 潤（岡山大学）
 
 * [BioRubyのRuby3.0.0対応状況](https://drive.google.com/file/d/1PRAjdkOqDdZtWi-xLp0bkHZZvfpzmfI0/view?usp=sharing)

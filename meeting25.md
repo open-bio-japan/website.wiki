@@ -68,7 +68,7 @@ Zoom での開催となります。当日になりましたら下記リンクか
 * [BioRubyのRuby3.0.0対応状況](https://drive.google.com/file/d/1PRAjdkOqDdZtWi-xLp0bkHZZvfpzmfI0/view?usp=sharing)
   * 後藤 直久（大阪大学）
 
-* [オープンな科学の営み]()
+* [オープンな科学の営み](https://docs.google.com/presentation/d/1i2CehnV81oWScrkXfgyEGPPGIju3c1mkhi-G_oH17Gs/edit?usp=sharing)
   * 荻島 創一（東北大学高等研究機構）
 
 

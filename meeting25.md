@@ -71,7 +71,7 @@ Zoom での開催となります。当日になりましたら下記リンクか
 * [Pajekを使う](http://example.org/スライドへのリンク)
   * 太田 潤（岡山大学）
 
-* [（仮題）BioRubyのRuby3.0対応状況](http://example.org/スライドへのリンク)
+* [BioRubyのRuby3.0.0対応状況](https://drive.google.com/file/d/1PRAjdkOqDdZtWi-xLp0bkHZZvfpzmfI0/view?usp=sharing)
   * 後藤 直久（大阪大学）
 
 * [（仮題）AIホスピタルの実現にむけて 山口大学の取り組み](http://example.org/スライドへのリンク)

@@ -72,7 +72,7 @@ Zoom での開催となります。当日になりましたら下記リンクか
   * 荻島 創一（東北大学高等研究機構）
 
 
-* [起業することにしました(仮称:ワンワンオミックス)]()
+* [起業することにしました(仮称:ワンワンオミックス)](https://docs.google.com/presentation/d/1wlHsPiNwjenSKa-U01QAKkc-YuXmEEKTYHQmNqNbCZg/edit#slide=id.gc352d66606_0_20)
   * 川島　武士 (国立遺伝学研究所)
 
 ## 総合討論

@@ -65,6 +65,9 @@ Zoom での開催となります。当日になりましたら下記リンクか
 * [BioRubyのRuby3.0.0対応状況](https://drive.google.com/file/d/1PRAjdkOqDdZtWi-xLp0bkHZZvfpzmfI0/view?usp=sharing)
   * 後藤 直久（大阪大学）
 
+* [オープンな科学の営み]()
+  * 荻島　創一（東北大学高等研究機構）
+
 ## 総合討論
 
 現状における課題（国の政策〜研究室レベルの問題などなんでも）やオープンバイオならではの開発テーマなど、

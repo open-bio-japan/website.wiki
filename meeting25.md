@@ -29,21 +29,21 @@ Zoom での開催となります。当日になりましたら下記リンクか
 * イントロダクション [データベース統合のその先と課題](https://docs.google.com/presentation/d/1m-YeD3eK1Ypauo65i0O1eiFH6b9HmjCOy2T76bPnoGI/edit?usp=sharing)
   * 片山 俊明（ライフサイエンス統合データベースセンター）
 
-* RDF-configによる複雑なグラフデータの認知
+* [RDF-configによる複雑なグラフデータの認知](https://docs.google.com/presentation/d/1m-YeD3eK1Ypauo65i0O1eiFH6b9HmjCOy2T76bPnoGI/edit#slide=id.gc605f01f44_0_307)
   * 片山 俊明（ライフサイエンス統合データベースセンター）
 
-* TogoIDによるリンク情報の集約と管理
+* [TogoIDによるリンク情報の集約と管理](https://docs.google.com/presentation/d/1m-YeD3eK1Ypauo65i0O1eiFH6b9HmjCOy2T76bPnoGI/edit#slide=id.gc605f01f44_0_339)
   * 片山 俊明（ライフサイエンス統合データベースセンター）
   * もしくは小野さん、山本さん
 
-* Togoサイトによる統合された情報を利活用するフレームワーク
+* [Togoサイトによる統合された情報を利活用するフレームワーク](https://docs.google.com/presentation/d/1m-YeD3eK1Ypauo65i0O1eiFH6b9HmjCOy2T76bPnoGI/edit#slide=id.gc605f01f44_0_321)
   * 片山 俊明（ライフサイエンス統合データベースセンター）
   * もしくは川島さん、大田さん、守屋さん
 
-* TogoサイトのためのSPARQList API開発と裏技
+* [TogoサイトのためのSPARQList API開発と裏技](https://docs.google.com/presentation/d/1m-YeD3eK1Ypauo65i0O1eiFH6b9HmjCOy2T76bPnoGI/edit#slide=id.gc605f01f44_0_3771)
   * 守屋 勇樹（ライフサイエンス統合データベースセンター）
 
-* MetaStanzaの開発
+* [MetaStanzaの開発](https://docs.google.com/presentation/d/1m-YeD3eK1Ypauo65i0O1eiFH6b9HmjCOy2T76bPnoGI/edit#slide=id.gc605f01f44_0_348)
   * 片山 俊明（ライフサイエンス統合データベースセンター）
   * もしくは守屋さん
 
@@ -56,11 +56,12 @@ Zoom での開催となります。当日になりましたら下記リンクか
 * [インタビューフォームの構造化](https://docs.google.com/presentation/d/1m-YeD3eK1Ypauo65i0O1eiFH6b9HmjCOy2T76bPnoGI/edit#slide=id.gc605f01f44_0_375)
   * 鎌田 真由美（京都大学医学研究科）
 
-* [AIホスピタルの実現にむけて 山口大学の取り組み](http://example.org/スライドへのリンク)
+* AIホスピタルの実現にむけて 山口大学の取り組み
   * 中津井 雅彦（山口大学）
 
 * [構造変異を含むバリアント情報のRDFによる標準化](https://docs.google.com/presentation/d/1m-YeD3eK1Ypauo65i0O1eiFH6b9HmjCOy2T76bPnoGI/edit#slide=id.gc605f01f44_0_366)
-  * 鎌田 真由美（京都大学医学研究科）
+  * 片山 俊明（ライフサイエンス統合データベースセンター）
+  * もしくは藤澤さん、川島さん、鎌田さん
 
 * [KusakiDB v1.0: a novel approach for assessing the existence and completeness of orthogroups in plant species](https://github.com/aghelfi/kusakiDB/blob/brief_presentation/kusakiDB_presentation.pdf)
   * Andrea Ghelfi（かずさDNA研究所）
@@ -74,7 +75,6 @@ Zoom での開催となります。当日になりましたら下記リンクか
 * [オープンな科学の営み](https://docs.google.com/presentation/d/1i2CehnV81oWScrkXfgyEGPPGIju3c1mkhi-G_oH17Gs/edit?usp=sharing)
   * 荻島 創一（東北大学高等研究機構）
 
-
 * [起業することにしました(仮称:ワンワンオミックス)](https://docs.google.com/presentation/d/1wlHsPiNwjenSKa-U01QAKkc-YuXmEEKTYHQmNqNbCZg/edit#slide=id.gc352d66606_0_20)
   * 川島　武士 (国立遺伝学研究所)
 
@@ -83,13 +83,9 @@ Zoom での開催となります。当日になりましたら下記リンクか
 現状における課題（国の政策〜研究室レベルの問題などなんでも）やオープンバイオならではの開発テーマなど、
 みなさんでざっくばらんに議論したいトピックを挙げてください。
 
-* ビッグデータ解析とEDA/ML/AI
-* データベースと手元の生データの架橋
-* いつまでやるのSPARQLthon
-* これからの人生
-* VISCのGVOをライブコーディング
-
 適当にトピックを取捨選択しながら、Google docsかslidesにメモをとりながらお話できればと思います。
+
+→ 13:00 を過ぎてしまったため、今回は討論の時間が取れませんでした。
 
 ## その他
 

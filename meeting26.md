@@ -35,7 +35,7 @@ Zoom での開催となります。当日になりましたら下記リンクか
 * [発表タイトル](http://example.org/スライドへのリンク)
   * 名前（所属）
 
-なお、発表タイトルにスライドへのリンクを付けていただけると幸いです。[第26回研究会のスライド](https://docs.google.com/presentation/d/1f9uY30C3BOL8X1bV18-7U7XyAou69hkCvEu_HcSEvfE/edit?usp=sharing)に追記いただいても構いません。
+なお、発表タイトルにスライドへのリンクを付けていただけると幸いです。[第26回オープンバイオ研究会のスライド](https://docs.google.com/presentation/d/1f9uY30C3BOL8X1bV18-7U7XyAou69hkCvEu_HcSEvfE/edit?usp=sharing)に追記いただいても構いません。
 
 ### 情報管理企画
 

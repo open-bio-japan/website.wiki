@@ -37,7 +37,7 @@ Zoom での開催となります。当日になりましたら下記リンクか
 
 なお、発表タイトルにスライドへのリンクを付けていただけると幸いです。[第26回オープンバイオ研究会のスライド](https://docs.google.com/presentation/d/1f9uY30C3BOL8X1bV18-7U7XyAou69hkCvEu_HcSEvfE/edit?usp=sharing)に追記いただいても構いません。
 
-### 情報管理企画
+### 情報管理の課題とノウハウ
 
 昨年オンライン開催した[第25回オープンバイオ研究会のスライド](https://docs.google.com/presentation/d/1m-YeD3eK1Ypauo65i0O1eiFH6b9HmjCOy2T76bPnoGI/edit#slide=id.gc605f01f44_0_116)で簡潔な総括をしましたが、オープンバイオ研究会はこれまでも様々な企画セッションを試してきました。
 

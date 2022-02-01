@@ -9,7 +9,7 @@
   * オンライン: （Zoom, URL は後日記載予定）
 * 宿泊予約: http://bioinfo.ec.t.kanazawa-u.ac.jp/~ken/sigbio/
 
-3月10日(木)の[第69回SIGBIO](http://www.ipsj.or.jp/kenkyukai/event/bio69.html)、
+3月10日(木)〜11日(金)の[第69回SIGBIO](http://www.ipsj.or.jp/kenkyukai/event/bio69.html)、
 3月11日(金)の[分子ロボット倫理研究会](https://cbiri.cbi-society.info/elsi/)と連続開催となります。
 
 ## 参加方法

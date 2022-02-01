@@ -39,7 +39,7 @@ Zoom での開催となります。当日になりましたら下記リンクか
 
 ### 情報管理企画
 
-昨年オンライン開催した第25回オープンバイオ研究会のスライドで[簡潔な総括](https://docs.google.com/presentation/d/1m-YeD3eK1Ypauo65i0O1eiFH6b9HmjCOy2T76bPnoGI/edit#slide=id.gc605f01f44_0_116)をしましたが、オープンバイオ研究会はこれまでも様々な企画セッションを試してきました。
+昨年オンライン開催した[第25回オープンバイオ研究会のスライド](https://docs.google.com/presentation/d/1m-YeD3eK1Ypauo65i0O1eiFH6b9HmjCOy2T76bPnoGI/edit#slide=id.gc605f01f44_0_116)で簡潔な総括をしましたが、オープンバイオ研究会はこれまでも様々な企画セッションを試してきました。
 
 今回は、皆さんの情報管理のノウハウをお聞きするのも面白いかなと思いつきましたので、こちらのトピックでの発表演題も歓迎です。
 

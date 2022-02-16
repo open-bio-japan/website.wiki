@@ -7,7 +7,7 @@
 * 場所: ハイブリッド
   * 現地開催: 金沢大学サテライト・プラザ（金沢市）
   * オンライン: （Zoom, URL は後日記載予定）
-* 宿泊予約: http://bioinfo.ec.t.kanazawa-u.ac.jp/~ken/sigbio/
+* 宿泊予約: 各自で金沢市内のホテル等を手配ください
 
 3月10日(木)〜11日(金)の[第69回SIGBIO](http://www.ipsj.or.jp/kenkyukai/event/bio69.html)、
 3月11日(金)の[分子ロボット倫理研究会](https://cbiri.cbi-society.info/elsi/)と連続開催となります。

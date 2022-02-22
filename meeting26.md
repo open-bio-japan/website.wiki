@@ -35,6 +35,14 @@ Zoom での開催となります。当日になりましたら下記リンクか
 
 * [発表タイトル](http://example.org/スライドへのリンク)
   * 名前（所属）
+* TogoDX: 統合データの俯瞰と高速化
+* TogoID: 探索的なデータベースID変換の課題と更新
+* RDF-config: 知識グラフの設計から統合および生成へ
+* SPARQL-GA: 遺伝的アルゴリズムによるSPARQLクエリの高速化
+* TogoStanza/MetaStanza: 可視化コンポーネントの開発と連携
+* VISC: TogoVarにおけるSVの標準化およびGVOの開発
+* ゲノム配列から見たデルタ株サブストレインの伝播
+  * 片山 俊明 (ライフサイエンス統合データベースセンター)
 
 なお、発表タイトルにスライドへのリンクを付けていただけると幸いです。[第26回オープンバイオ研究会のスライド](https://docs.google.com/presentation/d/1f9uY30C3BOL8X1bV18-7U7XyAou69hkCvEu_HcSEvfE/edit?usp=sharing)に追記いただいても構いません。
 

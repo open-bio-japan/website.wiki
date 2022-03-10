@@ -20,7 +20,7 @@
 * トピック: OpenBio26
 * 時間: 2022年3月12日 08:00 AM
   * 実際の開催時間は演題数によりますが 10:00〜昼過ぎくらいまでを想定しています
-* URL https://us04web.zoom.us/j/74430443401?pwd=MPtG0pMbXDcxq-UsGA3mevM703rEks.1
+* Zoom URL https://us04web.zoom.us/j/74430443401?pwd=MPtG0pMbXDcxq-UsGA3mevM703rEks.1
   * ミーティングID: 744 3044 3401
   * パスコード: YsJ4yS
 

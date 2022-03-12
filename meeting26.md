@@ -40,7 +40,7 @@
 * VISC: TogoVarにおけるSVの標準化およびGVOの開発
 * ゲノム配列から見たデルタ株サブストレインの伝播
 -->
-* TogoDX: 統合データの俯瞰と高速化
+* [TogoDX: 統合データの俯瞰と高速化](https://docs.google.com/presentation/d/1f9uY30C3BOL8X1bV18-7U7XyAou69hkCvEu_HcSEvfE/edit?usp=sharing)
   * 片山 俊明 (ライフサイエンス統合データベースセンター)
 * 疾患ゲノムデータ基盤の構築
   * 鎌田　真由美 (京都大学大学院　医学研究科)

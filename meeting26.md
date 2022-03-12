@@ -48,6 +48,8 @@
   * 兒嶋 佑季，小杉 孝嗣，大上 雅史（東京工業大学 情報理工学院）
 * BioRuby について
   * 後藤 直久 (大阪大学)
+* GGGenome
+  * 内藤 雄樹 (DBCLS)
 
 
 なお、発表タイトルにスライドへのリンクを付けていただけると幸いです。[第26回オープンバイオ研究会のスライド](https://docs.google.com/presentation/d/1f9uY30C3BOL8X1bV18-7U7XyAou69hkCvEu_HcSEvfE/edit?usp=sharing)に追記いただいても構いません。

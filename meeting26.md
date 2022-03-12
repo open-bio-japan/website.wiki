@@ -48,7 +48,7 @@
   * 古井 海里，大上 雅史（東京工業大学 情報理工学院）
 * [タンパク質間相互作用阻害剤設計のための分子生成手法の開発](https://www.li.c.titech.ac.jp/slide/openbio_Kojima_20220312.pdf)
   * 兒嶋 佑季，小杉 孝嗣，大上 雅史（東京工業大学 情報理工学院）
-* BioRuby について
+* [BioRuby の最近の更新状況について](https://drive.google.com/file/d/1KsKS5-HL-X2PLaGJ-0gbh1s2frmwwqaO/view?usp=sharing)
   * 後藤 直久 (大阪大学)
 * [GGGenome](https://data.dbcls.jp/~meso/pdf/2022-03-12.GGGenome_Naito.pdf)
   * 内藤 雄樹 (DBCLS)

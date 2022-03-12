@@ -50,7 +50,8 @@
   * 後藤 直久 (大阪大学)
 * GGGenome
   * 内藤 雄樹 (DBCLS)
-
+* 超高次元データのデータ統合と健康状態空間による構造化
+  * 荻島 創一 (ToMMo/INGEM)
 
 なお、発表タイトルにスライドへのリンクを付けていただけると幸いです。[第26回オープンバイオ研究会のスライド](https://docs.google.com/presentation/d/1f9uY30C3BOL8X1bV18-7U7XyAou69hkCvEu_HcSEvfE/edit?usp=sharing)に追記いただいても構いません。
 

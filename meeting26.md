@@ -53,7 +53,7 @@
 * GGGenome
   * 内藤 雄樹 (DBCLS)
 * 高次元の前向きコホートデータの健康状態空間による構造化
-  * 荻島 創一 (ToMMo/INGEM)
+  * 荻島 創一 (東北大学高等研究機構未来型医療創成センター/東北メディカル・メガバンク機構)
 
 なお、発表タイトルにスライドへのリンクを付けていただけると幸いです。[第26回オープンバイオ研究会のスライド](https://docs.google.com/presentation/d/1f9uY30C3BOL8X1bV18-7U7XyAou69hkCvEu_HcSEvfE/edit?usp=sharing)に追記いただいても構いません。
 

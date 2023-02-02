@@ -3,7 +3,7 @@
 第27回オープンバイオ研究会を2023年3月11日(土)の午前から北陸先端科学技術大学院大学にて開催します。
 
 * 日時: 2022年3月12日(土) 10:00〜最長で16:00くらい
-* 場所: [北陸先端科学技術大学院大学](https://www.jaist.ac.jp/top/access/) 中会議室
+* 場所: [北陸先端科学技術大学院大学](https://www.jaist.ac.jp/top/access/) 中講義室
 * 宿泊予約: まつさき旅館 https://forms.gle/BFdAoDsHYsxKxQEj7
 
 3月9-10日の[第73回バイオ情報学(SIGBIO)研究会、第142回数理モデル化と問題解決(MPS)研究会](http://www.ipsj.or.jp/kenkyukai/event/mps142bio73.html)、3月10日の[分子ロボット倫理研究会](https://cbiri.cbi-society.info/ws20230310/)と連続開催になります。

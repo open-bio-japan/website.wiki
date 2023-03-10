@@ -24,8 +24,13 @@
 
 発表希望者は下記の形式でタイトル、名前（所属）をご記入下さい。
 
+* バーチャルスクリーニングに適したAlphaFoldタンパク質立体構造モデルの選択
+  * 内河 慶輔（東京工業大学）
+* 「潜在空間分子設計」領域の紹介
+  * 大上 雅史（東京工業大学）
 * [発表タイトル](http://example.org/スライドへのリンク)
   * 名前（所属）
+
 
 なお、発表タイトルにスライドへのリンクを付けていただけると幸いです。[第27回オープンバイオ研究会のスライド](https://docs.google.com/presentation/d/1jUuyfaMDH5RbZjZ0tRArG6qFQ3GooWtbcuH0VHEuUbs/edit?usp=sharing)に追記いただいても構いません。
 

@@ -34,6 +34,8 @@
   * 川島　秀一（DBCLS）
 * [医療情報システムの医療情報の収集](https://docs.google.com/presentation/d/1vt-uVWhDtViH4geEyFNTijgEXZEl3SaRoZMqXH8XZAM/edit?usp=sharing)
   * 荻島 創一（ToMMo）
+* [GraphQLによる統合知識グラフの利活用](https://docs.google.com/presentation/d/1jUuyfaMDH5RbZjZ0tRArG6qFQ3GooWtbcuH0VHEuUbs/edit?usp=sharing)
+  * 片山 俊明(DBCLS)
 * [発表タイトル](http://example.org/スライドへのリンク)
   * 名前（所属）
 

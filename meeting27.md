@@ -30,7 +30,7 @@
   * 大上 雅史（東京工業大学）
 * BioRuby
   * 後藤 直久（大阪大学）
-* [TogoMedium](http://togomedium.org/compare-media/?gm_ids=M157%2CM1726%2CM2378%2CM2705%2CM301%2CM2414%2CM158)
+* [TogoMedium](https://docs.google.com/presentation/d/1p-O5D75oxRLhqAdcwoEfb070wFCecPNudTQr-klx6Jw/edit#slide=id.p)
   * 川島　秀一（DBCLS）
 * [発表タイトル](http://example.org/スライドへのリンク)
   * 名前（所属）

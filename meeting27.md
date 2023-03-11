@@ -36,6 +36,8 @@
   * 荻島 創一（ToMMo）
 * [GraphQLによる統合知識グラフの利活用](https://docs.google.com/presentation/d/1jUuyfaMDH5RbZjZ0tRArG6qFQ3GooWtbcuH0VHEuUbs/edit?usp=sharing)
   * 片山 俊明(DBCLS)
+* [タンパク質の立体構造情報の活用：複数の座標条件のそれぞれを満たすタンパク質構成原子の列挙](http://example.org/スライドへのリンク)
+  * 太田 潤（岡山大学）
 * [発表タイトル](http://example.org/スライドへのリンク)
   * 名前（所属）
 

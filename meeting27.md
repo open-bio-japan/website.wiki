@@ -32,9 +32,10 @@
   * 後藤 直久（大阪大学）
 * [TogoMedium](https://docs.google.com/presentation/d/1p-O5D75oxRLhqAdcwoEfb070wFCecPNudTQr-klx6Jw/edit#slide=id.p)
   * 川島　秀一（DBCLS）
+* [医療情報システムの医療情報の収集](https://docs.google.com/presentation/d/1vt-uVWhDtViH4geEyFNTijgEXZEl3SaRoZMqXH8XZAM/edit?usp=sharing)
+  * 荻島 創一（ToMMo）
 * [発表タイトル](http://example.org/スライドへのリンク)
   * 名前（所属）
-
 
 なお、発表タイトルにスライドへのリンクを付けていただけると幸いです。[第27回オープンバイオ研究会のスライド](https://docs.google.com/presentation/d/1jUuyfaMDH5RbZjZ0tRArG6qFQ3GooWtbcuH0VHEuUbs/edit?usp=sharing)に追記いただいても構いません。
 

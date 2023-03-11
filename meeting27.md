@@ -30,16 +30,16 @@
   * 内河 慶輔（東京工業大学）
 * 「潜在空間分子設計」領域の紹介
   * 大上 雅史（東京工業大学）
-* BioRuby
-  * 後藤 直久（大阪大学）
-* [TogoMedium](https://docs.google.com/presentation/d/1p-O5D75oxRLhqAdcwoEfb070wFCecPNudTQr-klx6Jw/edit#slide=id.p)
-  * 川島　秀一（DBCLS）
-* [医療情報システムの医療情報の収集](https://docs.google.com/presentation/d/1vt-uVWhDtViH4geEyFNTijgEXZEl3SaRoZMqXH8XZAM/edit?usp=sharing)
-  * 荻島 創一（ToMMo）
-* [GraphQLによる統合知識グラフの利活用にむけて](https://docs.google.com/presentation/d/1jUuyfaMDH5RbZjZ0tRArG6qFQ3GooWtbcuH0VHEuUbs/edit?usp=sharing)
-  * 片山 俊明(DBCLS)
 * タンパク質の立体構造情報の活用：複数の座標条件のそれぞれを満たすタンパク質構成原子の列挙
   * 太田 潤（岡山大学）
+* [GraphQLによる統合知識グラフの利活用にむけて](https://docs.google.com/presentation/d/1jUuyfaMDH5RbZjZ0tRArG6qFQ3GooWtbcuH0VHEuUbs/edit?usp=sharing)
+  * 片山 俊明(DBCLS)
+* BioRuby
+  * 後藤 直久（大阪大学）
+* [医療情報システムの医療情報の収集](https://docs.google.com/presentation/d/1vt-uVWhDtViH4geEyFNTijgEXZEl3SaRoZMqXH8XZAM/edit?usp=sharing)
+  * 荻島 創一（ToMMo）
+* [TogoMedium](https://docs.google.com/presentation/d/1p-O5D75oxRLhqAdcwoEfb070wFCecPNudTQr-klx6Jw/edit#slide=id.p)
+  * 川島　秀一（DBCLS）
 * [発表タイトル](http://example.org/スライドへのリンク)
   * 名前（所属）
 

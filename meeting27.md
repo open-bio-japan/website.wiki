@@ -34,7 +34,7 @@
   * 太田 潤（岡山大学）
 * [GraphQLによる統合知識グラフの利活用にむけて](https://docs.google.com/presentation/d/1jUuyfaMDH5RbZjZ0tRArG6qFQ3GooWtbcuH0VHEuUbs/edit?usp=sharing)
   * 片山 俊明(DBCLS)
-* BioRuby
+* [BioRuby](https://drive.google.com/file/d/18ClN0atJnvNsliSwWLkoEaZ1CORQ8qa3/view?usp=sharing)
   * 後藤 直久（大阪大学）
 * [医療情報システムの医療情報の収集](https://docs.google.com/presentation/d/1vt-uVWhDtViH4geEyFNTijgEXZEl3SaRoZMqXH8XZAM/edit?usp=sharing)
   * 荻島 創一（ToMMo）

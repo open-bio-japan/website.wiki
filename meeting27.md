@@ -24,7 +24,7 @@
 
 発表希望者は下記の形式でタイトル、名前（所属）をご記入下さい。
 
-* Data Management Plan of DDBJ Datasets using Shiny-SurrealDB: a study case
+* [Data Management Plan of DDBJ Datasets using Shiny-SurrealDB: a study case](https://github.com/aghelfi-ddbj/surreal_dblink/blob/main/AndreaGhelfi_OpenBio_20230311.pdf)
   * Andrea Ghelfi and Takatomo Fujisawa (DDBJ)
 * バーチャルスクリーニングに適したAlphaFoldタンパク質立体構造モデルの選択
   * 内河 慶輔（東京工業大学）

@@ -2,9 +2,9 @@
 
 第28回オープンバイオ研究会を2024年3月9日(土)の午前から北陸先端科学技術大学院大学にて開催します。
 
-* 日時: 2024年3月9日(土) 10:00〜最長で16:00くらい
+* 日時: 2024年3月9日(土) 10:00〜最長で15:00くらい
 * 場所: [北陸先端科学技術大学院大学](https://www.jaist.ac.jp/top/access/) 中講義室
-* 宿泊予約: まつさき旅館 (準備中)
+* 宿泊予約: まつさき旅館 ([予約フォーム](https://forms.gle/Uc8T1z55LSewH11m6))
 
 3月7-8日の[第77回バイオ情報学(SIGBIO)研究会、第147回数理モデル化と問題解決(MPS)研究会](http://www.ipsj.or.jp/kenkyukai/event/mps147bio77.html)、3月8日の[分子ロボット倫理研究会](https://cbiri.cbi-society.info/elsi/sigelsi/)と連続開催になります。
 
@@ -12,7 +12,7 @@
 
 現地参加で交流して頂くことを推奨しますが、オンライン参加希望の方は下記Zoomリンクからご参加ください。
 
-* トピック: OpenBio27
+* トピック: OpenBio28
 * 時間: 2024年3月9日 09:30 AM 大阪、札幌、東京
 * Zoom URL: https://us02web.zoom.us/j/82836037404?pwd=NW1mcEp4eVZuVVNmc1BITy9RUXdCUT09
   * ミーティングID: 828 3603 7404

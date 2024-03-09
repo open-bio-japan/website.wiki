@@ -42,6 +42,9 @@
 * [1秒でも早くAIにバイオインフォマティシャンを駆逐してもらうためにはどうすればいいのかみんなで考えよう会議](https://drive.google.com/file/d/16hhD7b9OUaDI7UXW8YhfwmIIU0sjGvoo/view?usp=sharing)
   * 大田達郎 (千葉大学 国際高等研究基幹・医学研究院人工知能医学)
 
+* [BioRuby](http://example.org/スライドへのリンク)
+  * 後藤直久（大阪大学微生物病研究所附属バイオインフォマティクスセンター）
+
 なお、発表タイトルにスライドへのリンクを付けていただけると幸いです。[第28回オープンバイオ研究会のスライド](https://docs.google.com/presentation/d/1HbFzeLrSvX0sEngiSz6IGe85-NmHad4_2nBPBkpJkXU/edit?usp=sharing)に追記いただいても構いません。
 
 ## 総合討論

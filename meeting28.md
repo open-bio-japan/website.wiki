@@ -39,6 +39,9 @@
 * [ChatGPTと読むAlphaMissense論文](https://www.docswell.com/s/tonets/Z1JG12-2024-03-09-100059)
   * 大上雅史（東京工業大学情報理工学院）
 
+* [1秒でも早くAIにバイオインフォマティシャンを駆逐してもらうためにはどうすればいいのかみんなで考えよう会議](https://drive.google.com/file/d/16hhD7b9OUaDI7UXW8YhfwmIIU0sjGvoo/view?usp=sharing)
+  * 大田達郎 (千葉大学 国際高等研究基幹・医学研究院人工知能医学)
+
 なお、発表タイトルにスライドへのリンクを付けていただけると幸いです。[第28回オープンバイオ研究会のスライド](https://docs.google.com/presentation/d/1HbFzeLrSvX0sEngiSz6IGe85-NmHad4_2nBPBkpJkXU/edit?usp=sharing)に追記いただいても構いません。
 
 ## 総合討論

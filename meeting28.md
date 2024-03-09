@@ -42,7 +42,7 @@
 * [1秒でも早くAIにバイオインフォマティシャンを駆逐してもらうためにはどうすればいいのかみんなで考えよう会議](https://drive.google.com/file/d/16hhD7b9OUaDI7UXW8YhfwmIIU0sjGvoo/view?usp=sharing)
   * 大田達郎 (千葉大学 国際高等研究基幹・医学研究院人工知能医学)
 
-* [BioRuby](http://example.org/スライドへのリンク)
+* [BioRuby](https://drive.google.com/file/d/1zqnzNObGZDy7ua1QdwGif5i_c2CNen6F/view?usp=drive_link)
   * 後藤直久（大阪大学微生物病研究所附属バイオインフォマティクスセンター）
 
 * LLMを仕事に使ったみた

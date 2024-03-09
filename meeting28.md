@@ -45,6 +45,9 @@
 * [BioRuby](http://example.org/スライドへのリンク)
   * 後藤直久（大阪大学微生物病研究所附属バイオインフォマティクスセンター）
 
+* LLMを仕事に使ったみた
+  * 川島秀一（ライフサイエンス統合データベースセンター）
+
 なお、発表タイトルにスライドへのリンクを付けていただけると幸いです。[第28回オープンバイオ研究会のスライド](https://docs.google.com/presentation/d/1HbFzeLrSvX0sEngiSz6IGe85-NmHad4_2nBPBkpJkXU/edit?usp=sharing)に追記いただいても構いません。
 
 ## 総合討論

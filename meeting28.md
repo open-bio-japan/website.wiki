@@ -33,7 +33,10 @@
 * 個人がデータ x AIで生きるゲノム社会の実現のために私たちはどうすればよいのか
   * 荻島創一（東北大学高等研究機構未来型医療創成センター/東北メディカル・メガバンク機構）
 
-なお、発表タイトルにスライドへのリンクを付けていただけると幸いです。[第28回オープンバイオ研究会のスライド](https://bit.ly/openbio28)に追記いただいても構いません。
+* [DBCLSのこれまでとこれからの研究開発](https://docs.google.com/presentation/d/1HbFzeLrSvX0sEngiSz6IGe85-NmHad4_2nBPBkpJkXU/edit#slide=id.g26b173d87dc_0_1343)
+  * 片山俊明 (バイオデータ研究拠点/ライフサイエンス統合データベースセンター)
+
+なお、発表タイトルにスライドへのリンクを付けていただけると幸いです。[第28回オープンバイオ研究会のスライド](https://docs.google.com/presentation/d/1HbFzeLrSvX0sEngiSz6IGe85-NmHad4_2nBPBkpJkXU/edit?usp=sharing)に追記いただいても構いません。
 
 ## 総合討論
 

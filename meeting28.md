@@ -30,7 +30,7 @@
 * なぜLLMはまだバイオインフォマティシャンを駆逐してくれていないのか
   * 荒川和晴（慶應義塾大学先端生命科学研究所）
 
-* 個人がデータ x AIで生きるゲノム社会の実現のために私たちはどうすればよいのか
+* [個人がデータ x AIで生きるゲノム社会の実現のために私たちはどうすればよいのか](https://docs.google.com/presentation/d/1B6VzYt4C4kgp5QSWawYpP78xslqOnN5EwnVB8OnJspU/edit#slide=id.p1)
   * 荻島創一（東北大学高等研究機構未来型医療創成センター/東北メディカル・メガバンク機構）
 
 * [DBCLSのこれまでとこれからの研究開発](https://docs.google.com/presentation/d/1HbFzeLrSvX0sEngiSz6IGe85-NmHad4_2nBPBkpJkXU/edit#slide=id.g26b173d87dc_0_1343)

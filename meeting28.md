@@ -36,7 +36,7 @@
 * [DBCLSのこれまでとこれからの研究開発](https://docs.google.com/presentation/d/1HbFzeLrSvX0sEngiSz6IGe85-NmHad4_2nBPBkpJkXU/edit#slide=id.g26b173d87dc_0_1343)
   * 片山俊明 (バイオデータ研究拠点/ライフサイエンス統合データベースセンター)
 
-* ChatGPTと読むAlphaMissense論文
+* [ChatGPTと読むAlphaMissense論文](https://www.docswell.com/s/tonets/Z1JG12-2024-03-09-100059)
   * 大上雅史（東京工業大学情報理工学院）
 
 なお、発表タイトルにスライドへのリンクを付けていただけると幸いです。[第28回オープンバイオ研究会のスライド](https://docs.google.com/presentation/d/1HbFzeLrSvX0sEngiSz6IGe85-NmHad4_2nBPBkpJkXU/edit?usp=sharing)に追記いただいても構いません。

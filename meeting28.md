@@ -45,7 +45,7 @@
 * [BioRuby](https://drive.google.com/file/d/1zqnzNObGZDy7ua1QdwGif5i_c2CNen6F/view?usp=sharing)
   * 後藤直久（大阪大学微生物病研究所附属バイオインフォマティクスセンター）
 
-* LLMを仕事に使ったみた
+* LLMを仕事に使ってみた
   * 川島秀一（ライフサイエンス統合データベースセンター）
 
 * オミクス解析を用いたイソカニムシ糸遺伝子の探索

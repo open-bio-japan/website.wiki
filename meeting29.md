@@ -6,7 +6,7 @@
 * 場所: [北陸先端科学技術大学院大学](https://www.jaist.ac.jp/top/access/) 中講義室
 * 宿泊予約: まつさき旅館 ([予約フォーム](TBA))
 
-3月6-7日の[第81回バイオ情報学(SIGBIO)研究会、第147回数理モデル化と問題解決(MPS)研究会](https://www.ipsj.or.jp/kenkyukai/event/bio81.html)、3月7日の[分子ロボット倫理研究会](https://cbiri.cbi-society.info/2025/01/04/jaist2025/)と連続開催になります。
+3月6-7日の[第81回バイオ情報学(SIGBIO)研究会](https://www.ipsj.or.jp/kenkyukai/event/bio81.html)、3月7日の[分子ロボット倫理研究会](https://cbiri.cbi-society.info/2025/01/04/jaist2025/)と連続開催になります。
 
 ## 参加方法
 

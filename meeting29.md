@@ -24,7 +24,9 @@
   * 名前（所属）
 
 
-なお、発表タイトルにスライドへのリンクを付けていただけると幸いです。[第29回オープンバイオ研究会のスライド](https://docs.google.com/presentation/d/1NQIpxEBk4E9JC-Dqw2tBHfq4Qe4682RN-FPwHrxUDs4/edit?usp=sharing)に追記いただいても構いません。
+なお、発表タイトルにスライドへのリンクを付けていただけると幸いです。
+
+[第29回オープンバイオ研究会のスライド](https://docs.google.com/presentation/d/1NQIpxEBk4E9JC-Dqw2tBHfq4Qe4682RN-FPwHrxUDs4/edit?usp=sharing)にスライドを追加する形で作成いただいても構いません。
 
 ## 総合討論
 

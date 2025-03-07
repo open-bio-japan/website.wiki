@@ -22,6 +22,7 @@
 
 * [発表タイトル](http://example.org/スライドへのリンク)
   * 名前（所属）
+* [テンソル分解を用いた教師無し学習による変数選択法の宣伝](https://docs.google.com/presentation/d/11YojIT2DzRKt_ynuFNF2IEiJMilYrjtDznX9Wgws1zI/edit?usp=sharing)
 
 
 なお、発表タイトルにスライドへのリンクを付けていただけると幸いです。

@@ -27,7 +27,7 @@
 * [学振芸人のお仕事](https://www.dropbox.com/scl/fi/a9k0cpnukiywbx5ugmvum/openbio29_ohue.pdf?rlkey=v05x2klu9q6m9i98p6luxay2i&dl=0)
   * 大上雅史（𝙎𝙘𝙞𝙚𝙣𝙘𝙚 𝙏𝙤𝙠𝙮𝙤）
 * [最近のLLMの利用例](https://docs.google.com/presentation/d/1HV3LtJgPqBHUVpIigYq71JWtHQ2-tZgQpLTrrnUQLu4/edit#slide=id.g333223573b7_0_174)
-　* 川島秀一（DBCLS）
+  * 川島秀一（DBCLS）
 
 なお、発表タイトルにスライドへのリンクを付けていただけると幸いです。
 

@@ -30,6 +30,8 @@
   * 川島秀一（DBCLS）
 * [BioRuby 2.0.6のリリースについて](https://drive.google.com/file/d/1sjpigJ7kK2AWT4a5oYsycmEyQ9RSM9Pd/view?usp=sharing)
   * 後藤直久（大阪大学微生物病研究所）
+* [生命情報デザイン](https://docs.google.com/presentation/d/1zUNRgjmziR-6W6SWLNmOrArWwQLiJlwlp_FKYotueu4/edit?usp=sharing)
+  * 鎌田真由美（北里大学 未来工学部）
 
 なお、発表タイトルにスライドへのリンクを付けていただけると幸いです。
 

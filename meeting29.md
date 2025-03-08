@@ -24,6 +24,8 @@
   * 名前（所属）
 * [テンソル分解を用いた教師無し学習による変数選択法の宣伝](https://docs.google.com/presentation/d/11YojIT2DzRKt_ynuFNF2IEiJMilYrjtDznX9Wgws1zI/edit?usp=sharing)
   * 田口善弘（中央大学理工学部物理学科）
+* [学振芸人のお仕事](https://www.dropbox.com/scl/fi/a9k0cpnukiywbx5ugmvum/openbio29_ohue.pdf?rlkey=v05x2klu9q6m9i98p6luxay2i&dl=0)
+  * 大上雅史（𝙎𝙘𝙞𝙚𝙣𝙘𝙚 𝙏𝙤𝙠𝙮𝙤）
 
 
 なお、発表タイトルにスライドへのリンクを付けていただけると幸いです。

@@ -28,6 +28,8 @@
   * 大上雅史（𝙎𝙘𝙞𝙚𝙣𝙘𝙚 𝙏𝙤𝙠𝙮𝙤）
 * [最近のLLMの利用例](https://docs.google.com/presentation/d/1HV3LtJgPqBHUVpIigYq71JWtHQ2-tZgQpLTrrnUQLu4/edit#slide=id.g333223573b7_0_174)
   * 川島秀一（DBCLS）
+* [BioRuby 2.0.6のリリースについて](https://drive.google.com/file/d/1sjpigJ7kK2AWT4a5oYsycmEyQ9RSM9Pd/view?usp=sharing)
+  * 後藤直久（大阪大学微生物病研究所）
 
 なお、発表タイトルにスライドへのリンクを付けていただけると幸いです。
 

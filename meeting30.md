@@ -4,7 +4,7 @@
 
 * 日時: 2026年3月14日(土) 10:00〜最長で12:30
 * 場所: [石川ハイテク交流センター](https://www.isico.or.jp/isp/abouthightech)
-* 宿泊予約: まつさき旅館 ([宿泊予約フォーム](準備中))
+* 宿泊予約: まつさき旅館 ([宿泊予約フォーム](https://forms.gle/rHhwfRxvmnUTNwEi6))
 
 3月12-13日の[第84回バイオ情報学(SIGBIO)研究会](https://www.ipsj.or.jp/kenkyukai/event/bio84.html)、3月13日の[CBI学会医療データAI解析実践研究会](https://cbiri.cbi-society.info/)と連続開催になります。
 

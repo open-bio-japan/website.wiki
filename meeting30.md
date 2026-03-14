@@ -26,6 +26,9 @@
 * [比データを対象としたプロテオーム解析における欠損値処理の検討](https://docs.google.com/presentation/d/1-WWye76p_lhrB8roLbFquxp5ALfrI3Ga/edit?usp=sharing&ouid=115401541349391482408&rtpof=true&sd=true)
   * 西崎愛花（北里大学未来工学研究科）
 
+* [研究紹介+研究室内スライドをチャットで探す試み](https://drive.google.com/file/d/1lJpWP2mZk0-LULxPCuIzVE0S2VXjK2hL/view?usp=sharing)
+  * 米山慧（東京科学大学 秋山研究室 修士1年）
+
 なお、発表タイトルにスライドへのリンクを付けていただけると幸いです。
 
 [第30回オープンバイオ研究会のスライド](https://bit.ly/openbio30)にスライドを追加する形で作成いただいても構いません。

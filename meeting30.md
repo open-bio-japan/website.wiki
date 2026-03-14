@@ -27,7 +27,7 @@
   * 西崎愛花（北里大学未来工学研究科）
 * [BioRubyの最近の開発について](https://drive.google.com/file/d/1ys_HYoSZi6gjL7YteyrSkbvB8c8UtYj4/view)
   * 後藤直久（大阪大学微生物病研究所）
-* [(自己紹介に代えて) 未利用微生物_Tumebacillus_からの新規天然物探索](https://drive.google.com/file/d/1LeD2I1Na0XvU6TUHUtYzKUAnLNC87muI/view?usp=sharing)
+* [(自己紹介に代えて) 未利用微生物Tumebacillusからの新規天然物探索](https://drive.google.com/file/d/1LeD2I1Na0XvU6TUHUtYzKUAnLNC87muI/view?usp=sharing)
   * 菊池雄太 (東京科学大学情報理工学院 大上研究室特任助教)
 
 なお、発表タイトルにスライドへのリンクを付けていただけると幸いです。

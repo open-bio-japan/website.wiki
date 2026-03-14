@@ -27,6 +27,8 @@
   * 西崎愛花（北里大学未来工学研究科）
 * [日本人集団におけるパーソナリティ特性と生活習慣病関連指標の遺伝的関連性の検討](https://drive.google.com/file/d/1kUI49NLuVR7HeifcUDgk0iJ-PbodJ3UB/view?usp=share_link)
   * 若林由莉（北里大学未来工学研究科）
+* [ゲノム情報のプライバシー権とはなにか](https://docs.google.com/presentation/d/1xAORv7wsxn2qsS0rghKP6O5O_rEuls19rp7tosIIZHs/edit?slide=id.p1#slide=id.p1)
+  * 荻島創一（東北大学高等研究機構未来型医療創成センター/東北メディカル・メガバンク機構ゲノム医科学情報学分野）
 * [BioRubyの最近の開発状況の報告](https://drive.google.com/file/d/1ys_HYoSZi6gjL7YteyrSkbvB8c8UtYj4/view)
   * 後藤直久（大阪大学微生物病研究所）
 * [(自己紹介に代えて) 未利用微生物Tumebacillusからの新規天然物探索](https://drive.google.com/file/d/1LeD2I1Na0XvU6TUHUtYzKUAnLNC87muI/view?usp=sharing)

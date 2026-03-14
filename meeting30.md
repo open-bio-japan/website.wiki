@@ -25,6 +25,8 @@
 
 * [比データを対象としたプロテオーム解析における欠損値処理の検討](https://docs.google.com/presentation/d/1-WWye76p_lhrB8roLbFquxp5ALfrI3Ga/edit?usp=sharing&ouid=115401541349391482408&rtpof=true&sd=true)
   * 西崎愛花（北里大学未来工学研究科）
+* [日本人集団におけるパーソナリティ特性と生活習慣病関連指標の遺伝的関連性の検討](https://drive.google.com/file/d/1kUI49NLuVR7HeifcUDgk0iJ-PbodJ3UB/view?usp=share_link)
+  * 若林由莉（北里大学未来工学研究科）
 * [BioRubyの最近の開発状況の報告](https://drive.google.com/file/d/1ys_HYoSZi6gjL7YteyrSkbvB8c8UtYj4/view)
   * 後藤直久（大阪大学微生物病研究所）
 * [(自己紹介に代えて) 未利用微生物Tumebacillusからの新規天然物探索](https://drive.google.com/file/d/1LeD2I1Na0XvU6TUHUtYzKUAnLNC87muI/view?usp=sharing)

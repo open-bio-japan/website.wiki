@@ -25,6 +25,8 @@
 
 * [比データを対象としたプロテオーム解析における欠損値処理の検討](https://docs.google.com/presentation/d/1-WWye76p_lhrB8roLbFquxp5ALfrI3Ga/edit?usp=sharing&ouid=115401541349391482408&rtpof=true&sd=true)
   * 西崎愛花（北里大学未来工学研究科）
+* [BioRubyの最近の開発について](https://drive.google.com/file/d/1ys_HYoSZi6gjL7YteyrSkbvB8c8UtYj4/view)
+  * 後藤直久（大阪大学微生物病研究所）
 
 
 なお、発表タイトルにスライドへのリンクを付けていただけると幸いです。

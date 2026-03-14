@@ -29,6 +29,9 @@
   * 後藤直久（大阪大学微生物病研究所）
 * [(自己紹介に代えて) 未利用微生物Tumebacillusからの新規天然物探索](https://drive.google.com/file/d/1LeD2I1Na0XvU6TUHUtYzKUAnLNC87muI/view?usp=sharing)
   * 菊池雄太 (東京科学大学情報理工学院 大上研究室特任助教)
+* [共溶媒MDシミュレーションを手っ取り早くやろう](https://speakerdeck.com/keisukeyanagisawa/openbio30)
+  * 柳澤渓甫（東京科学大学 情報理工学院 助教）
+
 
 なお、発表タイトルにスライドへのリンクを付けていただけると幸いです。
 

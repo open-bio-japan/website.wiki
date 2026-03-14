@@ -39,6 +39,8 @@
   * 大上雅史（東京科学大学 情報理工学院 准教授）
 * [研究紹介+研究室内スライドをチャットで探す試み](https://drive.google.com/file/d/1lJpWP2mZk0-LULxPCuIzVE0S2VXjK2hL/view?usp=sharing)
   * 米山慧（東京科学大学 秋山研究室 修士1年）
+* [研究紹介+科学技術行政とかの25年～30年周期説ある？](https://www.dropbox.com/scl/fi/ixby83u5o6m4p93s87tb5/.pptx?rlkey=g1034qq79gu9il49fllqa59d8&st=cy59bj52&dl=0)
+  * 秋山泰（東京科学大学 情報理工学院 教授）
 
 
 なお、発表タイトルにスライドへのリンクを付けていただけると幸いです。

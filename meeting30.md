@@ -12,7 +12,7 @@
 
 現地参加で交流して頂くことを推奨しますが、オンライン参加希望の方は下記Zoomリンクからご参加ください。
 
-* [Zoomリンク](準備中)
+* [Zoomリンク](https://us02web.zoom.us/j/88232145794?pwd=ufEYSPZG0yCjI043a1UU9xUVWPxz21.1)
 
 ## 発表演題
 

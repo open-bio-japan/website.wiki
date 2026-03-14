@@ -35,7 +35,7 @@
   * 菊池雄太 (東京科学大学情報理工学院 大上研究室特任助教)
 * [共溶媒MDシミュレーションを手っ取り早くやろう](https://speakerdeck.com/keisukeyanagisawa/openbio30)
   * 柳澤渓甫（東京科学大学 情報理工学院 助教）
-* [えーあいふぉーさいえんす]()
+* [えーあいふぉーさいえんす](https://www.dropbox.com/scl/fi/vh50iwvyhscykdlctmygp/openbio-ohue2026.pdf?rlkey=9283vu0o0ig98ibmkx9s16sf7&dl=0)
   * 大上雅史（東京科学大学 情報理工学院 准教授）
 * [研究紹介+研究室内スライドをチャットで探す試み](https://drive.google.com/file/d/1lJpWP2mZk0-LULxPCuIzVE0S2VXjK2hL/view?usp=sharing)
   * 米山慧（東京科学大学 秋山研究室 修士1年）

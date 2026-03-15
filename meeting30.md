@@ -24,7 +24,7 @@
   * 名前（所属）
 * [日本のデータベース事業およびデータベースセンターのあり方](https://docs.google.com/presentation/d/1sAjvPWmMD_bGLD_W4iEv6Lrs69dW3NyjIsRYyRp49t8/edit?usp=sharing)（たたき台）
   * 片山俊明（ライフサイエンス統合データベースセンター）
-* [An interactive 3D globe visualization of rare disease prevalence data](https://docs.google.com/presentation/d/1FtyJe0IKyZIWrOIeowHpqD82wS2xO-Csr4aFi1Vaza0/edit?slide=id.g3cfbbf41d04_0_0#slide=id.g3cfbbf41d04_0_0)（スライド・合成音声・リンクのみ）
+* [An interactive 3D globe visualization of rare disease prevalence data](https://docs.google.com/presentation/d/1FtyJe0IKyZIWrOIeowHpqD82wS2xO-Csr4aFi1Vaza0/edit?slide=id.g3cfbbf41d04_0_0#slide=id.g3cfbbf41d04_0_0)（合成音声・リンクのみ）
   * 大田達郎（千葉大学・人工知能医学）
 * [比データを対象としたプロテオーム解析における欠損値処理の検討](https://docs.google.com/presentation/d/1-WWye76p_lhrB8roLbFquxp5ALfrI3Ga/edit?usp=sharing&ouid=115401541349391482408&rtpof=true&sd=true)
   * 西崎愛花（北里大学未来工学研究科）

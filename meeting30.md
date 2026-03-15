@@ -20,8 +20,7 @@
 
 発表希望者は下記の形式でタイトル、名前（所属）をご記入下さい。
 
-* [発表タイトル](http://example.org/スライドへのリンク)
-  * 名前（所属）
+* [オープンバイオ研究会ふりかえり](https://docs.google.com/presentation/d/1m-YeD3eK1Ypauo65i0O1eiFH6b9HmjCOy2T76bPnoGI/edit?slide=id.gc605f01f44_0_116#slide=id.gc605f01f44_0_116)
 * [日本のデータベース事業およびデータベースセンターのあり方](https://docs.google.com/presentation/d/1sAjvPWmMD_bGLD_W4iEv6Lrs69dW3NyjIsRYyRp49t8/edit?usp=sharing)（たたき台）
   * 片山俊明（ライフサイエンス統合データベースセンター）
 * [An interactive 3D globe visualization of rare disease prevalence data](https://docs.google.com/presentation/d/1FtyJe0IKyZIWrOIeowHpqD82wS2xO-Csr4aFi1Vaza0/edit?slide=id.g3cfbbf41d04_0_0#slide=id.g3cfbbf41d04_0_0)（合成音声・リンクのみ）
@@ -44,7 +43,8 @@
   * 米山慧（東京科学大学 秋山研究室 修士1年）
 * [研究紹介+科学技術行政とかの25年～30年周期説ある？](https://www.dropbox.com/scl/fi/ixby83u5o6m4p93s87tb5/.pptx?rlkey=g1034qq79gu9il49fllqa59d8&st=cy59bj52&dl=0)
   * 秋山泰（東京科学大学 情報理工学院 教授）
-
+* [発表タイトル](http://example.org/スライドへのリンク)
+  * 名前（所属）
 
 なお、発表タイトルにスライドへのリンクを付けていただけると幸いです。
 
